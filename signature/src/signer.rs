@@ -4,6 +4,8 @@ use crate::error::Error;
 
 #[cfg(feature = "digest")]
 use crate::digest::Update;
+#[cfg(feature = "digest")]
+use core::ops::AsyncFn;
 
 #[cfg(feature = "rand_core")]
 use crate::rand_core::{CryptoRng, TryCryptoRng};

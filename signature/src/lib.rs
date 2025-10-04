@@ -17,6 +17,9 @@
     unused_qualifications
 )]
 
+#![cfg(feature = "digest")]
+#![feature(async_closure)]
+
 //! # Design
 //!
 //! This crate provides a common set of traits for signing and verifying
